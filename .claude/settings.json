@@ -1,0 +1,36 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-settings.json",
+	"permissions": {
+		"allow": [
+			"Bash(bun run *)",
+			"Bash(bun test)",
+			"Bash(bun test *)",
+			"Bash(bun src/cli.ts *)",
+			"Bash(bun scripts/*)",
+			"Bash(bun install)",
+			"Bash(bun install *)",
+			"Bash(bun pm pack *)",
+			"Bash(bunx --bun *)",
+			"Bash(git *)",
+			"Bash(gh run view *)",
+			"Bash(gh run list *)",
+			"Bash(gh run watch *)",
+			"Bash(gh pr view *)",
+			"Bash(gh pr checks *)",
+			"Read",
+			"Edit",
+			"Write"
+		],
+		"deny": [
+			"Bash(bun publish)",
+			"Bash(bun publish *)",
+			"Bash(bun x *)",
+			"Bash(bunx --bun npm *)",
+			"Bash(git push --force*)",
+			"Bash(git push -f*)",
+			"Bash(git push * --force*)",
+			"Bash(git push * -f*)",
+			"Bash(git push *+*)"
+		]
+	}
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 488" width="720" height="488" role="img" aria-label="dobun build run twice: four tasks run in parallel, then all four are skipped from the cache">
+	<title>dobun build run twice: four tasks run in parallel, then all four are skipped from the cache</title>
+	<rect width="720" height="488" rx="12" fill="#121315"/>
+	<path fill="#1C1E21" d="M0 12A12 12 0 0 1 12 0H708A12 12 0 0 1 720 12V36H0z"/>
+	<circle cx="24" cy="18" r="5" fill="#3A3D42"/>
+	<circle cx="42" cy="18" r="5" fill="#3A3D42"/>
+	<circle cx="60" cy="18" r="5" fill="#3A3D42"/>
+	<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14">
+		<text x="24" y="66" fill="#F2EFEA" textLength="8.4" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">$</text>
+		<text x="40.8" y="66" fill="#F2EFEA" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="700" xml:space="preserve">dobun build</text>
+		<text x="24" y="86" fill="#7C9BFF" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lint      |</text>
+		<text x="124.8" y="86" fill="#F2EFEA" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">checked 12 files</text>
+		<text x="24" y="106" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="106" fill="#F2EFEA" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lint</text>
+		<text x="82.8" y="106" fill="#F2EFEA" textLength="58.8" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(430ms)</text>
+		<text x="24" y="126" fill="#D68DF5" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">typecheck |</text>
+		<text x="124.8" y="126" fill="#F2EFEA" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">no type errors</text>
+		<text x="24" y="146" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="146" fill="#F2EFEA" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">typecheck</text>
+		<text x="124.8" y="146" fill="#F2EFEA" textLength="58.8" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(630ms)</text>
+		<text x="24" y="166" fill="#F2B84B" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">test      |</text>
+		<text x="124.8" y="166" fill="#F2EFEA" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">48 passed</text>
+		<text x="24" y="186" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="186" fill="#F2EFEA" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">test</text>
+		<text x="82.8" y="186" fill="#F2EFEA" textLength="58.8" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(830ms)</text>
+		<text x="24" y="206" fill="#F2B84B" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build     |</text>
+		<text x="124.8" y="206" fill="#F2EFEA" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">wrote dist/app.js</text>
+		<text x="24" y="226" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="226" fill="#F2EFEA" textLength="42" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build</text>
+		<text x="91.2" y="226" fill="#F2EFEA" textLength="50.4" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(20ms)</text>
+		<text x="24" y="246" fill="#F2EFEA" textLength="478.8" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">— 4 ok · 880ms total · critical path 850ms (test → build)</text>
+		<text x="24" y="286" fill="#F2EFEA" textLength="8.4" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">$</text>
+		<text x="40.8" y="286" fill="#F2EFEA" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="700" xml:space="preserve">dobun build</text>
+		<text x="24" y="306" fill="#7C9BFF" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lint      |</text>
+		<text x="124.8" y="306" fill="#F2EFEA" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">checked 12 files</text>
+		<text x="24" y="326" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="326" fill="#F2EFEA" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lint</text>
+		<text x="82.8" y="326" fill="#F2EFEA" textLength="67.2" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(cached)</text>
+		<text x="24" y="346" fill="#D68DF5" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">typecheck |</text>
+		<text x="124.8" y="346" fill="#F2EFEA" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">no type errors</text>
+		<text x="24" y="366" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="366" fill="#F2EFEA" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">typecheck</text>
+		<text x="124.8" y="366" fill="#F2EFEA" textLength="67.2" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(cached)</text>
+		<text x="24" y="386" fill="#F2B84B" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">test      |</text>
+		<text x="124.8" y="386" fill="#F2EFEA" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">48 passed</text>
+		<text x="24" y="406" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="406" fill="#F2EFEA" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">test</text>
+		<text x="82.8" y="406" fill="#F2EFEA" textLength="67.2" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(cached)</text>
+		<text x="24" y="426" fill="#F2B84B" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build     |</text>
+		<text x="124.8" y="426" fill="#F2EFEA" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">wrote dist/app.js</text>
+		<text x="24" y="446" fill="#5FD08F" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✓</text>
+		<text x="40.8" y="446" fill="#F2EFEA" textLength="42" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build</text>
+		<text x="91.2" y="446" fill="#F2EFEA" textLength="67.2" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">(cached)</text>
+		<text x="24" y="466" fill="#F2EFEA" textLength="243.6" lengthAdjust="spacingAndGlyphs" opacity="0.6" xml:space="preserve">— 4 ok (4 cached) · 8ms total</text>
+	</g>
+</svg>

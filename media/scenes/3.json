@@ -1,0 +1,99 @@
+{
+	"headline": "Flags checked before anything runs",
+	"columns": 80,
+	"commands": [
+		{
+			"shown": "dobun deploy --env prod",
+			"argv": [
+				"deploy",
+				"--env",
+				"prod"
+			],
+			"exit": 2
+		},
+		{
+			"shown": "dobun deploy --replicas 12",
+			"argv": [
+				"deploy",
+				"--replicas",
+				"12"
+			],
+			"exit": 2
+		}
+	],
+	"lines": [
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dobun deploy --env prod",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "error",
+				"fg": "red",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " Task \"deploy\": invalid value \"prod\" for --env. Expected one of: staging, p",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "roduction.",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[],
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dobun deploy --replicas 12",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "error",
+				"fg": "red",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " Task \"deploy\": invalid value 12 for --replicas: Too big: expected number t",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "o be <=8",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		]
+	]
+}

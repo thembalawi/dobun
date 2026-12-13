@@ -1,0 +1,263 @@
+{
+	"headline": "Says why it ran again",
+	"columns": 80,
+	"commands": [
+		{
+			"shown": "echo '{ \"strict\": true }' > tsconfig.json",
+			"argv": [],
+			"exit": 0
+		},
+		{
+			"shown": "dobun explain build",
+			"argv": [
+				"explain",
+				"build"
+			],
+			"exit": 0
+		}
+	],
+	"lines": [
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "echo '{ \"strict\": true }' > tsconfig.json",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[],
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dobun explain build",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "build",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			},
+			{
+				"text": " ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "— Bundle the app",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "profile: piped (output captured by dobun) · concurrency 32",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[],
+		[
+			{
+				"text": "plan (dependencies first):",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " lint       ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "would skip (cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "↻",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " typecheck  would run — inputs changed (modified: tsconfig.json)",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " test       ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "would skip (cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "↻",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " build      would run — dependency fingerprints changed",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[],
+		[
+			{
+				"text": "details for build:",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  deps:     lint, typecheck, test",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  inputs:   src/**/*.ts (2 files)",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  outputs:  dist/** ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(present)",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  env:      ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "no schema",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  cache:    miss — dependency fingerprints changed",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "            ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "fingerprint 0123456789abcdef",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[],
+		[
+			{
+				"text": "explain assumes default args and no passthrough (--) — nothing was run",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		]
+	]
+}

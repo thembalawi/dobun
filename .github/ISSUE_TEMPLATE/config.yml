@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://mbalawi.com/dobun/docs
+    about: Guides and reference for every feature.
+  - name: Questions & ideas
+    url: https://github.com/thembalawi/dobun/discussions
+    about: Ask questions or float ideas before opening an issue.
