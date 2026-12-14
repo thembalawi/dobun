@@ -1,0 +1,74 @@
+{
+	"name": "@mbalawi/dun",
+	"version": "0.1.0",
+	"description": "A typed task runner for Bun. Tasks live in a do.ts.",
+	"type": "module",
+	"license": "MIT",
+	"author": "Mohammed Albalawi (https://mbalawi.com)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/thembalawi/dun.git"
+	},
+	"bugs": {
+		"url": "https://github.com/thembalawi/dun/issues"
+	},
+	"homepage": "https://mbalawi.com/dun",
+	"bin": {
+		"dun": "dist/cli.js"
+	},
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./ssh": {
+			"types": "./dist/ssh.d.ts",
+			"default": "./dist/ssh.js"
+		},
+		"./compose": {
+			"types": "./dist/compose.d.ts",
+			"default": "./dist/compose.js"
+		},
+		"./reference.json": "./dist/reference.json",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"skills"
+	],
+	"engines": {
+		"bun": ">=1.4.0"
+	},
+	"peerDependencies": {
+		"@types/bun": ">=1.4.0"
+	},
+	"peerDependenciesMeta": {
+		"@types/bun": {
+			"optional": true
+		}
+	},
+	"keywords": [
+		"bun",
+		"task-runner",
+		"make",
+		"typescript",
+		"monorepo",
+		"cli"
+	],
+	"scripts": {
+		"dun": "bun src/cli.ts",
+		"test": "bun test --parallel",
+		"coverage": "bun test --coverage",
+		"typecheck": "bunx --bun tsc --noEmit",
+		"lint": "bunx --bun biome check .",
+		"fix": "bunx --bun biome check --write .",
+		"build": "bun scripts/build.ts && bun scripts/reference.ts",
+		"prepublishOnly": "bun run build"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.10",
+		"@types/bun": "1.4.0",
+		"typescript": "6.0.3",
+		"zod": "4.4.3"
+	}
+}

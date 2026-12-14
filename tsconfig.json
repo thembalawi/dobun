@@ -1,0 +1,45 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"lib": [
+			"ESNext"
+		],
+		"types": [
+			"bun"
+		],
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"noFallthroughCasesInSwitch": true,
+		"noEmit": true,
+		"allowImportingTsExtensions": true,
+		"skipLibCheck": true,
+		"isolatedModules": true,
+		"verbatimModuleSyntax": true,
+		"forceConsistentCasingInFileNames": true,
+		"paths": {
+			"~/*": [
+				"./src/*"
+			],
+			"@mbalawi/dun": [
+				"./src/index.ts"
+			],
+			"@mbalawi/dun/*": [
+				"./src/*"
+			]
+		},
+		"resolveJsonModule": true
+	},
+	"include": [
+		"src",
+		"test",
+		"do.ts",
+		"scripts",
+		"examples"
+	],
+	"exclude": [
+		"test/fixtures/**/node_modules",
+		"dist"
+	]
+}

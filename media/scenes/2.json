@@ -1,0 +1,339 @@
+{
+	"headline": "Runs in parallel, skips what did not change",
+	"columns": 80,
+	"commands": [
+		{
+			"shown": "dun build",
+			"argv": [
+				"build"
+			],
+			"exit": 0
+		},
+		{
+			"shown": "dun build",
+			"argv": [
+				"build"
+			],
+			"exit": 0
+		}
+	],
+	"lines": [
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dun build",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "lint      |",
+				"fg": "blue",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " checked 12 files",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " lint ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(430ms)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "typecheck |",
+				"fg": "magenta",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " no type errors",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " typecheck ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(630ms)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "test      |",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " 48 passed",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " test ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(830ms)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "build     |",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " wrote dist/app.js",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " build ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(20ms)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "— 4 ok · 880ms total · critical path 850ms (test → build)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[],
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dun build",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "lint      |",
+				"fg": "blue",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " checked 12 files",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " lint ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "typecheck |",
+				"fg": "magenta",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " no type errors",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " typecheck ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "test      |",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " 48 passed",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " test ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "build     |",
+				"fg": "yellow",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " wrote dist/app.js",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "✓",
+				"fg": "green",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": " build ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(cached)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "— 4 ok (4 cached) · 8ms total",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		]
+	]
+}

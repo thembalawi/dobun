@@ -1,0 +1,176 @@
+{
+	"headline": "Every task in one typed file",
+	"columns": 80,
+	"commands": [
+		{
+			"shown": "dun",
+			"argv": [
+				"ls"
+			],
+			"exit": 0
+		}
+	],
+	"lines": [
+		[
+			{
+				"text": "$ ",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			},
+			{
+				"text": "dun",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "tasks in do.ts",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[],
+		[
+			{
+				"text": "Verify",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "lint     ",
+				"fg": "cyan",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "  Lint the sources",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "typecheck",
+				"fg": "cyan",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "  Type-check the sources",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "test     ",
+				"fg": "cyan",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "  Run the test suite",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			}
+		],
+		[],
+		[
+			{
+				"text": "Release",
+				"fg": null,
+				"bold": true,
+				"dim": false
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "build    ",
+				"fg": "cyan",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "  Bundle the app  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(deps: lint, typecheck, test)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[
+			{
+				"text": "  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "deploy   ",
+				"fg": "cyan",
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "  Ship a build to an environment  ",
+				"fg": null,
+				"bold": false,
+				"dim": false
+			},
+			{
+				"text": "(deps: build)",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		],
+		[],
+		[
+			{
+				"text": "run a task with \"dun <task>\" — details with \"dun ls --json\"",
+				"fg": null,
+				"bold": false,
+				"dim": true
+			}
+		]
+	]
+}

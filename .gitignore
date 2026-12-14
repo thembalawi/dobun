@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.dun/
+coverage/
+*.tsbuildinfo
+.env.local
+.env.*.local
+!test/fixtures/**/.env.local
+!test/fixtures/**/.env.*.local
+*.tgz
+pack/
+.claude/settings.local.json
