@@ -4,7 +4,7 @@
 	"description": "A typed task runner for Bun. Tasks live in a do.ts.",
 	"type": "module",
 	"license": "MIT",
-	"author": "Mohammed Albalawi (https://mbalawi.com)",
+	"author": "mbalawi (https://mbalawi.com)",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/thembalawi/dun.git"
