@@ -12,7 +12,9 @@ name: Release
 # A push that changes no version stops after `version` and never asks for
 # approval. Neither does a push before the first publish: npm has no trusted
 # publisher for a package that does not exist yet, so the owner publishes the
-# first version by hand (.claude/skills/dun-release) and pushes main after. No dependency code runs while the publish identity exists: the
+# first version by hand (.claude/skills/dun-release) and pushes main after.
+#
+# No dependency code runs while the publish identity exists: the
 # publish job has no checkout and no install, and its npm is the one bundled
 # with the pinned Node (no `npm install -g`).
 #
