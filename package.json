@@ -1,6 +1,6 @@
 {
 	"name": "@mbalawi/dun",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "A typed task runner for Bun. Tasks live in a do.ts.",
 	"type": "module",
 	"license": "MIT",

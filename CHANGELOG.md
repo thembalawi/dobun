@@ -7,6 +7,10 @@ All notable changes to dun are documented here. The format follows
 Each published version gets a git tag (`v<version>`) and a GitHub Release
 created automatically by the release workflow.
 
-## 0.1.0
+## 0.1.1 - 2026-12-14
+
+- Published by the release workflow with npm provenance, so the npm page links this version to the exact commit and workflow run that built it. No behaviour change.
+
+## 0.1.0 - 2026-12-14
 
 First release.

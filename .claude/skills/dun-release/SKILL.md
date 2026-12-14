@@ -39,7 +39,7 @@ The first version (0.1.0) has no trusted publisher yet. Prepare it; the owner pu
 
 1. From the release commit: `bun run build`, then `bun pm pack --destination pack`, then `bun scripts/check-pack.ts pack/mbalawi-dun-<version>.tgz`. Record `git rev-parse HEAD`: that commit is what gets tagged in step 5. Report the file list of `pack/mbalawi-dun-<version>.tgz` and the commit.
 2. The owner creates a granular npm token (read and write, 1 day), and runs in his own terminal: `read -rs NPM_CONFIG_TOKEN && export NPM_CONFIG_TOKEN && bun publish ./pack/mbalawi-dun-<version>.tgz --access public && unset NPM_CONFIG_TOKEN`. The token never enters chat, files or shell history.
-3. If npm refuses the name, stop and ask the owner. Do not fall back to a scoped name.
+3. If npm refuses the name, stop and ask the owner; never pick another name yourself.
 4. Only now, when the owner asks: push `main` (it must contain the recorded commit). The workflow sees the version on npm, asks no approval, and warns that it has no provenance to tag.
 5. When the owner asks, tag the recorded commit by hand: write the `## <version>` section of `CHANGELOG.md` to a notes file, then `gh release create v<version> --repo thembalawi/dun --target <recorded commit> --title v<version> --notes-file <notes file>`. Never tag `main`'s head instead: it may have moved past the published commit.
 6. On npmjs.com the owner adds the trusted publisher: GitHub Actions, owner `thembalawi`, repository `dun`, workflow `release.yml`, environment `npm`, and allows direct publish. Why: a new entry only stages, and expires unused after 48 hours.
@@ -49,5 +49,5 @@ The first version (0.1.0) has no trusted publisher yet. Prepare it; the owner pu
 ## Check afterwards
 
 - `gh run list --workflow release.yml` and `gh run view <id>` show the run; the owner approves the `npm` environment in GitHub.
-- `bun info dun version` reads the registry.
+- `bun info @mbalawi/dun version` reads the registry.
 - An OIDC or authentication error in `publish` points at the trusted publisher settings on npmjs.com. Only the owner can change them.
