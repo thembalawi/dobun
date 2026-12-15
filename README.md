@@ -41,7 +41,7 @@ dun explain build # why it will run or skip, without running it
 - Cached: tasks skip when their input files, mode and env are unchanged, and `explain` names what changed.
 - Services: readiness checks, watch mode and background runs.
 - Workspaces and CI: `^build` deps replace turbo, `--affected` and `dun ci` run only what changed, git hooks come from `do.ts`.
-- Agents: `--json`, `--dry=json`, a read-only mode and a skill (`dun skill install`).
+- Agents: `--json`, `--dry=json`, a read-only mode and a skill: `bunx skills add https://mbalawi.com/dun`, or `dun skill install`.
 
 Optional subpaths: `@mbalawi/dun/ssh` for deploys over SSH, `@mbalawi/dun/compose` for Docker Compose tasks.
 
