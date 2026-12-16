@@ -7,7 +7,7 @@ A typed task runner for Bun. Users write a `do.ts`; dun runs it as a dependency 
 - **Bun only.** `bun install`, `bun run`, `bun test`, `bun <file>`, `bunx --bun <bin>`. Never `node`, `npx`, `pnpm`, `yarn` or `corepack`. Why: Node silently runs any bin with a `node` shebang, and dun is tested only on Bun.
 - **The one npm exception** is the `publish` job of `.github/workflows/release.yml`: `npm publish` of the already built tarball. Why: npm exchanges the job's OIDC identity for a short-lived token and adds provenance; `bun publish` can do neither.
 - **Zero runtime dependencies.** `dependencies` stays empty; use Bun built-ins (`$`, `Bun.spawn`, `Bun.Glob`, `Bun.hash`, `node:util parseArgs`). Why: the package installs fast and has nothing to audit.
-- **Never publish, tag or push** unless the owner asks. The first publish of a version line is the owner's hand; later ones go through the release workflow and its approval click.
+- **Never publish, tag or push** unless asked. Releases go through the release workflow and its approval.
 - `.claude/settings.json` still allows every `git` and `bunx --bun` command, `bun run <file>`, `bun scripts/*` and dun tasks unprompted, and these can run any code, including a full `gh`; its deny list blocks only publishing and force pushes. The approval click on the `npm` environment is the real gate.
 - **Secrets stay out of chat, commits, logs and files.** Why: the repository is public.
 - Never name another tool or a former name of this package in code, docs, tests or messages.
@@ -64,4 +64,4 @@ A typed task runner for Bun. Users write a `do.ts`; dun runs it as a dependency 
 
 ## Releasing
 
-Use `.claude/skills/dun-release/SKILL.md`. Never publish, tag or push a release without the owner.
+- `release.yml`: a push to `main` that changes the version in `package.json` builds, waits for approval on the `npm` environment, publishes through trusted publishing, then tags `v<version>`.

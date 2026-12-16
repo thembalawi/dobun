@@ -5,14 +5,12 @@ name: Release
 #
 #   version  contents: read   package.json against the registry and Releases
 #   build    contents: read   check, build, pack, inspect; uploads the tarball
-#   publish  id-token: write  environment `npm` (the owner's approval click);
+#   publish  id-token: write  environment `npm`;
 #                             publishes the exact tarball `build` inspected
 #   release  contents: write  tags v<version> and creates the GitHub Release
 #
 # A push that changes no version stops after `version` and never asks for
-# approval. Neither does a push before the first publish: npm has no trusted
-# publisher for a package that does not exist yet, so the owner publishes the
-# first version by hand (.claude/skills/dun-release) and pushes main after.
+# approval.
 #
 # No dependency code runs while the publish identity exists: the
 # publish job has no checkout and no install, and its npm is the one bundled
@@ -23,9 +21,7 @@ name: Release
 #
 # Retry: a failed `release` after a successful publish is retried with
 # "Re-run failed jobs"; a later run on main also creates a missing Release
-# for a version already on npm, tagging the commit its provenance names. A
-# version without provenance (the hand-published first one) names no commit,
-# so it is never tagged here: the owner tags it by hand.
+# for a version already on npm, tagging the commit its provenance names.
 #
 # Every action is pinned by full commit SHA; the comment names its release.
 
@@ -101,9 +97,8 @@ jobs:
               latest=$(jq -r '."dist-tags".latest // ""' "$packument")
               ;;
             404)
-              # Not on npm at all. The first version is the owner's hand,
-              # never this workflow: stop before any approval is asked.
-              echo "::warning::$PACKAGE is not on npm yet: the owner publishes $version by hand first (.claude/skills/dun-release), then this workflow takes over"
+              # Not on npm at all.
+              echo "::warning::$PACKAGE is not on npm yet"
               {
                 echo "version=$version"
                 echo "publish=false"
@@ -367,8 +362,8 @@ jobs:
             404)
               # Only the hand-published first version has no provenance, and
               # nothing here says which commit it was packed from: main may
-              # have moved on. Never guess; the owner tags it by hand.
-              echo "::warning::$PACKAGE@$VERSION has no provenance, so no commit to tag: tag v$VERSION by hand (.claude/skills/dun-release)"
+              # have moved on.
+              echo "::warning::$PACKAGE@$VERSION has no provenance, so no commit to tag: tag v$VERSION by hand"
               {
                 echo "### v$VERSION not tagged"
                 echo ""

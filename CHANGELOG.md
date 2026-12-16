@@ -5,8 +5,7 @@ All notable changes to dun are documented here. The format follows
 [SemVer](https://semver.org) (0.x: a breaking change bumps the minor).
 
 The release workflow creates a git tag (`v<version>`) and a GitHub Release for
-each version it publishes; a version the owner publishes by hand is tagged by
-hand.
+each version it publishes.
 
 ## 0.1.1 - 2026-12-14
 
